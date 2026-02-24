@@ -1,10 +1,11 @@
+const { database } = require("./database.js")
 const { roundup } = require("./cattle.js")
 const { hireDrovers } = require("./drovers.js")
 const { journeyMaker } = require("./journey.js")
 
-const cattleToDrive = 50
-const drovers = hireDrovers(cattleToDrive)
-const cattle = roundup(cattleToDrive)
+let cattleToDrive = 50
+const drovers = hireDrovers(cattleToDrive, database)
+const cattle = roundup(cattleToDrive, database)
 const journey = journeyMaker()
 
 console.log(`

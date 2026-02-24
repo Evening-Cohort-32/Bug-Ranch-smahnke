@@ -76,11 +76,14 @@ Your journey will take you through the wildness of the American Midwest and acro
 ```
 
 1. In the **main** module, one of the first lines of code is `const drovers = hireDrovers(cattleToDrive)`. Explain what the value of the `drovers` variable is when that line of code runs.
-   > Your answer here
+   > The value of `drovers` is the data of 5 drovers pulled at random from the drovers array. 
+
 2. At the bottom of the main module, you will see the following code - `for (const drover of drovers)`. Explain what the values of both the `drover` and the `drovers` variables are.
-   > Your answer here
+   > `drovers` refers to the array of drovers, and `drover` is the individual drovers within the array, typically used in tandem to loop through objects one at a time (drovers, in this case) in an array.
+
 3. In the **journey** module, there is a `journeyMaker()` function. In that function, there is a variable named `areas` which will have the value of an object. Use your debugger to show what the value of each key is on that object. Use [Loom](https://www.loom.com) to record your session.
-   > Your public Loom URL here
+   > [Your public Loom URL here](https://www.loom.com/share/f6b9db3d86be424abf625f95b04088e6)
+
 4. Also in the **journey** module, there is the following code:
    ```js
    for (let forestNumber = 0; forestNumber < areas.forests; forestNumber++) {
@@ -88,11 +91,14 @@ Your journey will take you through the wildness of the American Midwest and acro
    }
    ```
    Explain this code with your best vocabulary.
-   > Your answer here
+   > This code pushes the forest terrain into the "journey" array. The forestNumber value begins at 0, and the code instructs the number of forests pulled for the area to be less than the number of forests allotted in the createForests function -- in this case, a maximum of 2 forests. It is possible to then pick 0, 1, or 2 forests. However, the postfix on the forestNumber adds 1 to the number of forests rendered... I'm assuming so that a forest is rendered in the array at all times.
+   Finally, after the code has invoked a forest, it's pushed into the journey array.
+
 5. Explain the value of the `database` variable in the **database** module. Be as comprehensive as possible.
-   > Your answer here
+   > Database holds an array of several objects that are ALSO arrays filled with their own respective objects. For instance, the database array includes the "cattleTypes" array which holds several objects of data related to types of cattle. Then the database array also holds the "drovers" array which contains several objects of data related to drovers. In this way, "database" is an array holding a collection of arrays as objects.
+
 6. In the **drovers** module, there is a `hireDrovers()` function. You will notice the following code on that line - `(herdSize)`. What is that defining, and where does it get its value?
-   > Your answer here
+   > The parameter `herdSize` defines the number of cattle in the scenario so the function can calculate how many drovers to hire based on the number of cattle. In this case, it gets its value from the `cattleToDrive` value under main.js.
 
 ## When You Are Done
 
